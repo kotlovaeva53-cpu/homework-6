@@ -6,17 +6,50 @@
     <title>Document</title>
 </head>
 <body>
-  <header>
-    <nav>
-        <a href="#">Главная</a>
-    </nav>
-</header>
-<main>
-    <h1 style="color: blue;">Мой первый проект</h1> <p>Привет! Я учусь делать сайты.</p>
-    <ul>
-        <li>HTML — структура</li>
-        <li>CSS — красота</li>
-    </ul>
-</main>
+  <body>
+    <header>
+        <nav>
+            <a href="#">Главная</a> | <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1 style="color: blue; text-align: center;">Мой учебный проект</h1> <section id="about">
+            <h2>Обо мне</h2>
+            <p>Я начинающий разработчик. В этом задании я использую HTML и CSS.</p>
+            <img src="https://via.placeholder.com/100" alt="Логотип">
+        </section>
+
+        <section>
+            <h2>Мои навыки</h2>
+            <ul>
+                <li>Основы HTML</li>
+                <li>Работа с Git</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>План обучения</h2>
+            <table border="1">
+                <tr>
+                    <th>Модуль</th>
+                    <th>Тема</th>
+                </tr>
+                <tr>
+                    <td>Неделя 6</td>
+                    <td>HTML и CSS</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="contacts">
+            <h2>Связаться со мной</h2>
+            <form>
+                <input type="text" placeholder="Имя">
+                <button type="submit">Отправить</button>
+            </form>
+        </section>
+    </main>
+</body>
 </body>
 </html>
